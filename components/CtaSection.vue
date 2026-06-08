@@ -10,7 +10,7 @@ import { siteData } from '~/data/siteData'
         <div class="cta-section__content">
           <p class="cta-section__eyebrow">Acil iletişim</p>
           <h2>Kapıda mı kaldınız?</h2>
-          <p>Durumunuzu anlatın, size en uygun çözüm için hemen iletişime geçin.</p>
+          <p>Ev, oto, kasa, kapı ve kilit işlemleri için hızlı iletişime geçin.</p>
           <a class="cta-section__phone" :href="siteData.phoneHref">{{ siteData.phoneDisplay }}</a>
           <span class="cta-section__trust">Doğrudan Ömer Oktar ile iletişim kurabilirsiniz.</span>
         </div>

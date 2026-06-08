@@ -3,50 +3,30 @@ import {
   Building2,
   Car,
   DoorOpen,
+  House,
   KeyRound,
   LockKeyhole,
   ShieldCheck,
   Wrench
 } from 'lucide-vue-next'
-import { siteData } from '~/data/siteData'
+import { services, siteData } from '~/data/siteData'
 
 const createWhatsappHref = (service: string) =>
   `https://wa.me/${siteData.whatsappNumber}?text=${encodeURIComponent(
     `Merhaba Oktar Anahtarcılık, ${service} hakkında bilgi almak istiyorum.`
   )}`
 
-const services = [
-  {
-    title: 'Kapı Açma',
-    description: 'Kapıda kaldığınızda hızlı iletişim kurarak çözüm alabilirsiniz.',
-    icon: DoorOpen
-  },
-  {
-    title: 'Kilit Değişimi',
-    description: 'Ev, iş yeri ve farklı alanlar için kilit değişimi desteği.',
-    icon: LockKeyhole
-  },
-  {
-    title: 'Yedek Anahtar',
-    description: 'Günlük kullanım için yedek anahtar çözümleri.',
-    icon: KeyRound
-  },
-  {
-    title: 'Oto Anahtar Destek',
-    description: 'Araç anahtarıyla ilgili ihtiyaçlarınız için iletişime geçin.',
-    icon: Car
-  },
-  {
-    title: 'İş Yeri Kilit Çözümleri',
-    description: 'Dükkan, ofis ve iş yerleri için anahtar ve kilit desteği.',
-    icon: Building2
-  },
-  {
-    title: 'Kilit Bakım ve Onarım',
-    description: 'Kilit sistemlerinde bakım, kontrol ve onarım desteği.',
-    icon: Wrench
-  }
-] as const
+const serviceIcons = {
+  home: House,
+  car: Car,
+  autoLock: LockKeyhole,
+  safe: ShieldCheck,
+  door: DoorOpen,
+  lock: LockKeyhole,
+  key: KeyRound,
+  business: Building2,
+  wrench: Wrench
+} as const
 </script>
 
 <template>
@@ -55,18 +35,18 @@ const services = [
       <div class="services-section__header">
         <div>
           <p class="section__eyebrow">Hizmetler</p>
-          <h2 class="section__title">Anahtar ve kilit ihtiyaçlarınız için profesyonel destek</h2>
+          <h2 class="section__title">Anahtarcılık Hizmetleri</h2>
         </div>
         <p class="section__text">
-          Ev, iş yeri ve günlük kullanım için ihtiyaç duyduğunuz anahtarcılık çözümlerinde
-          Oktar Anahtarcılık ile iletişime geçebilirsiniz.
+          Ev, oto, kasa, kapı ve kilit işlemleri için ihtiyacınız olan hizmeti seçip
+          Oktar Anahtarcılık ile hızlıca iletişime geçebilirsiniz.
         </p>
       </div>
 
       <div class="services-section__grid">
         <article v-for="service in services" :key="service.title" class="service-card">
           <div class="service-card__icon" aria-hidden="true">
-            <component :is="service.icon" :size="23" :stroke-width="2.15" />
+            <component :is="serviceIcons[service.icon]" :size="23" :stroke-width="2.15" />
           </div>
           <div>
             <h3>{{ service.title }}</h3>
@@ -112,9 +92,9 @@ const services = [
 
 .service-card {
   display: grid;
-  min-height: 218px;
+  min-height: 204px;
   align-content: start;
-  gap: var(--space-4);
+  gap: var(--space-3);
   border: 1px solid rgb(226 232 240 / 0.94);
   border-radius: var(--radius-md);
   background: #ffffff;

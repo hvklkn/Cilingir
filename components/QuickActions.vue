@@ -1,33 +1,33 @@
 <script setup lang="ts">
-import { BriefcaseBusiness, KeyRound, LockKeyhole, MessageCircle, Plus } from 'lucide-vue-next'
+import { Car, House, LockKeyhole, MessageCircle, ShieldCheck } from 'lucide-vue-next'
 import { siteData } from '~/data/siteData'
 
 const createWhatsappHref = (message: string) => `https://wa.me/${siteData.whatsappNumber}?text=${encodeURIComponent(message)}`
 
 const actions = [
   {
-    title: 'Kapıda kaldım',
-    description: 'Hızlı iletişim kurun',
-    message: 'Merhaba Oktar Anahtarcılık, kapıda kaldım. Destek almak istiyorum.',
-    icon: LockKeyhole
+    title: 'Ev çilingir hizmeti',
+    description: 'Ev kapısı için hızlı destek alın',
+    message: 'Merhaba Oktar Anahtarcılık, ev çilingir hizmeti hakkında bilgi almak istiyorum.',
+    icon: House
+  },
+  {
+    title: 'Oto çilingir / oto kilit',
+    description: 'Araç kilidi için hemen yazın',
+    message: 'Merhaba Oktar Anahtarcılık, oto çilingir / oto kilit hizmeti hakkında bilgi almak istiyorum.',
+    icon: Car
+  },
+  {
+    title: 'Kasa çilingir',
+    description: 'Kasa kilidi için bilgi alın',
+    message: 'Merhaba Oktar Anahtarcılık, kasa çilingir hizmeti hakkında bilgi almak istiyorum.',
+    icon: ShieldCheck
   },
   {
     title: 'Kilit değişimi',
-    description: 'Durumunuzu anlatın',
+    description: 'Yeni kilit çözümü isteyin',
     message: 'Merhaba Oktar Anahtarcılık, kilit değişimi hakkında bilgi almak istiyorum.',
-    icon: KeyRound
-  },
-  {
-    title: 'Yedek anahtar',
-    description: 'Anahtar ihtiyacınız için yazın',
-    message: 'Merhaba Oktar Anahtarcılık, yedek anahtar hizmeti hakkında bilgi almak istiyorum.',
-    icon: Plus
-  },
-  {
-    title: 'İş yeri kilit çözümü',
-    description: 'İş yeriniz için destek alın',
-    message: 'Merhaba Oktar Anahtarcılık, iş yeri kilit çözümleri hakkında bilgi almak istiyorum.',
-    icon: BriefcaseBusiness
+    icon: LockKeyhole
   }
 ] as const
 </script>

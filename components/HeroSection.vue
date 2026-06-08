@@ -2,7 +2,7 @@
 import { CheckCircle2, Clock3, KeyRound, MapPin, MessageCircle, PhoneCall, ShieldCheck } from 'lucide-vue-next'
 import { siteData } from '~/data/siteData'
 
-const services = ['Kapı açma', 'Kilit değişimi', 'Yedek anahtar'] as const
+const services = ['Ev çilingir', 'Oto çilingir', 'Kasa çilingir'] as const
 </script>
 
 <template>
@@ -16,14 +16,13 @@ const services = ['Kapı açma', 'Kilit değişimi', 'Yedek anahtar'] as const
         </span>
 
         <h1>
-          Kapıda kaldığınızda
-          <span>güvenilir çilingir</span>
-          desteği
+          Ev, Oto ve Kasa Çilingir Hizmetlerinde
+          <span>Güvenilir Destek</span>
         </h1>
 
         <p class="hero-section__description">
-          Oktar Anahtarcılık; kapı açma, kilit değişimi, yedek anahtar ve kilit çözümlerinde
-          hızlı iletişim kurabileceğiniz yerel işletmedir.
+          Oktar Anahtarcılık; ev çilingir, oto çilingir, oto kilit, kasa çilingir, kapı açma,
+          kilit değişimi ve yedek anahtar hizmetlerinde hızlı iletişim kurabileceğiniz yerel işletmedir.
         </p>
 
         <div class="hero-section__actions">
@@ -67,7 +66,7 @@ const services = ['Kapı açma', 'Kilit değişimi', 'Yedek anahtar'] as const
           </div>
 
           <a class="hero-card__phone" :href="siteData.phoneHref">{{ siteData.phoneDisplay }}</a>
-          <p class="hero-card__description">Kapı, kilit ve anahtar işlemleri için hızlı iletişim.</p>
+          <p class="hero-card__description">Ev, oto, kasa, kapı ve kilit işlemleri için hızlı iletişim.</p>
 
           <div class="hero-card__services" aria-label="Mini hizmet listesi">
             <span v-for="service in services" :key="service">

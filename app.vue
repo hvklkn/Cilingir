@@ -10,6 +10,7 @@
       <CtaSection />
       <LocationSection />
       <ContactSection />
+      <FaqSection />
     </main>
     <AppFooter />
     <MobileStickyCTA />

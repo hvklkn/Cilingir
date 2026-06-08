@@ -1,13 +1,30 @@
-const title = 'Oktar Anahtarcılık | Çilingir ve Anahtar Hizmetleri'
+import { faqItems, services } from './data/siteData'
+
+const title = 'Oktar Anahtarcılık | Ev, Oto, Kasa Çilingir ve Oto Kilit Hizmeti'
 
 const description =
-  'Oktar Anahtarcılık; kapı açma, kilit değişimi, yedek anahtar ve çilingir hizmetleri için güvenilir iletişim noktasıdır.'
+  'Oktar Anahtarcılık; ev çilingir, oto çilingir, oto kilit, kasa çilingir, kapı açma, kilit değişimi ve yedek anahtar hizmetleri için güvenilir iletişim noktasıdır.'
+
+const ogDescription =
+  'Ev çilingir, oto çilingir, oto kilit, kasa çilingir, kapı açma, kilit değişimi ve yedek anahtar hizmetleri için Oktar Anahtarcılık ile iletişime geçin.'
+
+// TODO: Gerçek domain kesinleştiğinde Vercel URL'siyle birlikte robots.txt ve sitemap.xml içindeki domaini güncelleyin.
+const siteUrl = 'https://oktar-anahtarcilik.vercel.app'
+
+const offerServiceTypes = services.slice(0, 7).map((service) => service.title)
+const localBusinessServiceTypes = [...offerServiceTypes, 'Anahtarcılık Hizmetleri']
 
 const localBusinessJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Locksmith',
   name: 'Oktar Anahtarcılık',
+  description,
   telephone: '+905392451953',
+  url: siteUrl,
+  founder: {
+    '@type': 'Person',
+    name: 'Ömer Oktar'
+  },
   employee: {
     '@type': 'Person',
     name: 'Ömer Oktar'
@@ -17,7 +34,38 @@ const localBusinessJsonLd = {
     streetAddress: 'Maarif Mahallesi, Yahya Hoca Efendi Sitesi, 92013. Sk, B Blok, Kat 1, No: 1 / No: 78',
     addressCountry: 'TR'
   },
-  serviceType: 'Locksmith'
+  areaServed: [
+    {
+      '@type': 'Place',
+      name: 'Maarif Mahallesi'
+    },
+    {
+      '@type': 'Country',
+      name: 'Türkiye'
+    }
+  ],
+  serviceType: localBusinessServiceTypes,
+  makesOffer: offerServiceTypes.map((serviceType) => ({
+    '@type': 'Offer',
+    itemOffered: {
+      '@type': 'Service',
+      name: serviceType,
+      serviceType
+    }
+  }))
+}
+
+const faqPageJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqItems.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer
+    }
+  }))
 }
 
 export default defineNuxtConfig({
@@ -36,6 +84,10 @@ export default defineNuxtConfig({
       },
       title,
       link: [
+        {
+          rel: 'canonical',
+          href: siteUrl
+        },
         {
           rel: 'preconnect',
           href: 'https://fonts.googleapis.com'
@@ -65,8 +117,11 @@ export default defineNuxtConfig({
         },
         {
           property: 'og:description',
-          content:
-            'Kapı açma, kilit değişimi, yedek anahtar ve anahtarcılık çözümleri için Oktar Anahtarcılık ile iletişime geçin.'
+          content: ogDescription
+        },
+        {
+          property: 'og:url',
+          content: siteUrl
         },
         {
           property: 'og:type',
@@ -81,6 +136,10 @@ export default defineNuxtConfig({
         {
           type: 'application/ld+json',
           innerHTML: JSON.stringify(localBusinessJsonLd)
+        },
+        {
+          type: 'application/ld+json',
+          innerHTML: JSON.stringify(faqPageJsonLd)
         }
       ]
     }

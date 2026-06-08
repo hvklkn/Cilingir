@@ -1,21 +1,14 @@
 <script setup lang="ts">
 import { MapPin, MessageCircle, PhoneCall, Send, UserRound } from 'lucide-vue-next'
 import { ref } from 'vue'
-import { siteData } from '~/data/siteData'
+import { services, siteData } from '~/data/siteData'
 
 const name = ref('')
 const phone = ref('')
 const selectedService = ref('')
 const message = ref('')
 
-const serviceOptions = [
-  'Kapı Açma',
-  'Kilit Değişimi',
-  'Yedek Anahtar',
-  'Oto Anahtar Destek',
-  'İş Yeri Kilit Çözümleri',
-  'Kilit Bakım ve Onarım'
-] as const
+const serviceOptions = services.map((service) => service.title)
 
 const contactCards = [
   {
@@ -68,9 +61,9 @@ const submitWhatsappForm = () => {
     <div class="container contact-section__inner">
       <div class="contact-section__content">
         <p class="section__eyebrow">İletişim</p>
-        <h2 class="section__title">İletişime geçin</h2>
+        <h2 class="section__title">İletişime Geçin</h2>
         <p class="section__text">
-          Kapı, kilit ve anahtar ihtiyaçlarınız için Oktar Anahtarcılık ile hızlıca iletişim kurabilirsiniz.
+          Ev, oto, kasa, kapı ve kilit ihtiyaçlarınız için Oktar Anahtarcılık ile hızlıca iletişim kurabilirsiniz.
         </p>
 
         <div class="contact-section__cards">

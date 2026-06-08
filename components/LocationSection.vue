@@ -8,7 +8,7 @@ import { siteData } from '~/data/siteData'
     <div class="container location-section__inner">
       <div class="location-section__content">
         <p class="section__eyebrow">Konum</p>
-        <h2 class="section__title">Maarif Mahallesi’nde yerel iletişim noktası</h2>
+        <h2 class="section__title">Konum ve İletişim</h2>
         <p class="section__text">
           Oktar Anahtarcılık’a ulaşmak ve yol tarifi almak için Google Maps bağlantısını kullanabilirsiniz.
         </p>

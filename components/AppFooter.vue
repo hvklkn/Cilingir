@@ -3,10 +3,10 @@ import { KeyRound, MapPin, PhoneCall } from 'lucide-vue-next'
 import { siteData } from '~/data/siteData'
 
 const footerServices = [
-  'Kapı açma',
-  'Kilit değişimi',
-  'Yedek anahtar',
-  'İş yeri kilit çözümleri'
+  'Ev çilingir',
+  'Oto çilingir / oto kilit',
+  'Kasa çilingir',
+  'Kilit değişimi'
 ] as const
 </script>
 
@@ -21,13 +21,13 @@ const footerServices = [
           <strong>{{ siteData.businessName }}</strong>
         </NuxtLink>
         <p>
-          Oktar Anahtarcılık; kapı açma, kilit değişimi, yedek anahtar ve anahtarcılık
-          çözümleri için iletişim noktasıdır.
+          Oktar Anahtarcılık; ev, oto, kasa, kapı ve kilit çözümleri için güvenilir
+          iletişim noktasıdır.
         </p>
       </div>
 
       <div class="app-footer__column">
-        <h2>İletişim</h2>
+        <strong class="app-footer__heading">İletişim</strong>
         <a :href="siteData.phoneHref">
           <PhoneCall :size="17" :stroke-width="2.2" />
           {{ siteData.phoneDisplay }}
@@ -39,7 +39,7 @@ const footerServices = [
       </div>
 
       <div class="app-footer__column">
-        <h2>Hizmetler</h2>
+        <strong class="app-footer__heading">Hizmetler</strong>
         <a v-for="service in footerServices" :key="service" href="#hizmetler">{{ service }}</a>
       </div>
     </div>
@@ -103,7 +103,7 @@ const footerServices = [
   gap: var(--space-3);
 }
 
-.app-footer__column h2 {
+.app-footer__heading {
   margin: 0 0 var(--space-2);
   color: #ffffff;
   font-size: 15px;

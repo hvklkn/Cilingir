@@ -17,10 +17,10 @@ const checklist = [
     <div class="container why-us-section__inner">
       <div class="why-us-section__content">
         <p class="section__eyebrow">Neden Oktar Anahtarcılık?</p>
-        <h2 class="section__title">Anahtar ve kilit işlerinizde güvenilir iletişim önemlidir.</h2>
+        <h2 class="section__title">Neden Oktar Anahtarcılık?</h2>
         <p class="section__text">
-          Oktar Anahtarcılık, ihtiyaç duyduğunuz anda ulaşabileceğiniz, yerel ve güven odaklı
-          bir anahtarcılık hizmeti sunar.
+          Yerel anahtarcı ve çilingir desteği aradığınızda Oktar Anahtarcılık ile
+          doğrudan iletişim kurabilirsiniz.
         </p>
 
         <div class="why-us-section__stats" aria-label="Güven bilgileri">

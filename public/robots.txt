@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: Gerçek domain kesinleştiğinde geçici Vercel domainini güncelleyin.
+Sitemap: https://oktar-anahtarcilik.vercel.app/sitemap.xml

@@ -12,4 +12,81 @@ export const siteData = {
     'https://www.google.com/maps/search/?api=1&query=Maarif%20Mahallesi%20Yahya%20Hoca%20Efendi%20Sitesi%2092013.%20Sk%20B%20Blok%20Kat%201%20No%201%20No%2078'
 } as const
 
+export const services = [
+  {
+    title: 'Ev Çilingir',
+    description:
+      'Ev kapısı, daire kapısı ve konut kilit işlemleri için Oktar Anahtarcılık ile iletişime geçebilirsiniz.',
+    icon: 'home'
+  },
+  {
+    title: 'Oto Çilingir',
+    description: 'Araç kapısı, oto anahtar ve araç kilit ihtiyaçlarınız için hızlı iletişim kurabilirsiniz.',
+    icon: 'car'
+  },
+  {
+    title: 'Oto Kilit',
+    description: 'Oto kilit sistemleriyle ilgili destek almak için Oktar Anahtarcılık’a ulaşabilirsiniz.',
+    icon: 'autoLock'
+  },
+  {
+    title: 'Kasa Çilingir',
+    description: 'Kasa kilidi ve kasa açma ihtiyaçlarınız için bilgi almak üzere iletişime geçebilirsiniz.',
+    icon: 'safe'
+  },
+  {
+    title: 'Kapı Açma',
+    description: 'Kapıda kaldığınızda kapı açma hizmeti için hızlıca arayabilir veya WhatsApp’tan yazabilirsiniz.',
+    icon: 'door'
+  },
+  {
+    title: 'Kilit Değişimi',
+    description: 'Ev, iş yeri, dükkan ve farklı alanlar için kilit değişimi desteği alabilirsiniz.',
+    icon: 'lock'
+  },
+  {
+    title: 'Yedek Anahtar',
+    description: 'Günlük kullanım için yedek anahtar çözümleri hakkında bilgi alabilirsiniz.',
+    icon: 'key'
+  },
+  {
+    title: 'İş Yeri Kilit Çözümleri',
+    description: 'Ofis, dükkan ve iş yeri kilit ihtiyaçları için iletişime geçebilirsiniz.',
+    icon: 'business'
+  },
+  {
+    title: 'Kilit Bakım ve Onarım',
+    description: 'Kilit sistemlerinde bakım, kontrol ve onarım için destek alabilirsiniz.',
+    icon: 'wrench'
+  }
+] as const
+
+export const faqItems = [
+  {
+    question: 'Oktar Anahtarcılık hangi hizmetleri veriyor?',
+    answer:
+      'Ev çilingir, oto çilingir, oto kilit, kasa çilingir, kapı açma, kilit değişimi ve yedek anahtar hizmetleri için iletişim sağlayabilirsiniz.'
+  },
+  {
+    question: 'Oto çilingir hizmeti için nasıl iletişime geçebilirim?',
+    answer:
+      'Oto çilingir ve oto kilit ihtiyaçlarınız için telefonla arayabilir veya WhatsApp üzerinden mesaj gönderebilirsiniz.'
+  },
+  {
+    question: 'Kasa çilingir hizmeti var mı?',
+    answer: 'Kasa çilingir ve kasa kilidi ihtiyaçlarınız için Oktar Anahtarcılık ile iletişime geçebilirsiniz.'
+  },
+  {
+    question: 'Ev çilingir hizmeti veriliyor mu?',
+    answer: 'Ev kapısı, daire kapısı ve konut kilit işlemleri için iletişime geçebilirsiniz.'
+  },
+  {
+    question: 'Konum bilgisi nerede?',
+    answer:
+      'Adres bilgisi site içinde yer almaktadır. Adres müşteri tarafından teyit edildiğinde son haliyle güncellenecektir.'
+  }
+] as const
+
 export type SiteData = typeof siteData
+export type Service = (typeof services)[number]
+export type FaqItem = (typeof faqItems)[number]
