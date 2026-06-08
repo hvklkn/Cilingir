@@ -30,6 +30,12 @@ export const services = [
     icon: 'autoLock'
   },
   {
+    title: 'Oto Anahtar',
+    description:
+      'Araç anahtarı, oto kilit ve oto çilingir ihtiyaçlarınız için Oktar Anahtarcılık ile iletişime geçebilirsiniz.',
+    icon: 'key'
+  },
+  {
     title: 'Kasa Çilingir',
     description: 'Kasa kilidi ve kasa açma ihtiyaçlarınız için bilgi almak üzere iletişime geçebilirsiniz.',
     icon: 'safe'
@@ -65,12 +71,12 @@ export const faqItems = [
   {
     question: 'Oktar Anahtarcılık hangi hizmetleri veriyor?',
     answer:
-      'Ev çilingir, oto çilingir, oto kilit, kasa çilingir, kapı açma, kilit değişimi ve yedek anahtar hizmetleri için iletişim sağlayabilirsiniz.'
+      'Ev çilingir, oto çilingir, oto kilit, oto anahtar, kasa çilingir, kapı açma, kilit değişimi ve yedek anahtar hizmetleri için iletişim sağlayabilirsiniz.'
   },
   {
     question: 'Oto çilingir hizmeti için nasıl iletişime geçebilirim?',
     answer:
-      'Oto çilingir ve oto kilit ihtiyaçlarınız için telefonla arayabilir veya WhatsApp üzerinden mesaj gönderebilirsiniz.'
+      'Oto çilingir, oto kilit ve oto anahtar ihtiyaçlarınız için telefonla arayabilir veya WhatsApp üzerinden mesaj gönderebilirsiniz.'
   },
   {
     question: 'Kasa çilingir hizmeti var mı?',

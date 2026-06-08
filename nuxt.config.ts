@@ -3,15 +3,15 @@ import { faqItems, services } from './data/siteData'
 const title = 'Oktar Anahtarcılık | Ev, Oto, Kasa Çilingir ve Oto Kilit Hizmeti'
 
 const description =
-  'Oktar Anahtarcılık; ev çilingir, oto çilingir, oto kilit, kasa çilingir, kapı açma, kilit değişimi ve yedek anahtar hizmetleri için güvenilir iletişim noktasıdır.'
+  'Oktar Anahtarcılık; ev çilingir, oto çilingir, oto kilit, oto anahtar, kasa çilingir, kapı açma, kilit değişimi ve yedek anahtar hizmetleri için güvenilir iletişim noktasıdır.'
 
 const ogDescription =
-  'Ev çilingir, oto çilingir, oto kilit, kasa çilingir, kapı açma, kilit değişimi ve yedek anahtar hizmetleri için Oktar Anahtarcılık ile iletişime geçin.'
+  'Ev çilingir, oto çilingir, oto kilit, oto anahtar, kasa çilingir, kapı açma, kilit değişimi ve yedek anahtar hizmetleri için Oktar Anahtarcılık ile iletişime geçin.'
 
 // TODO: Gerçek domain kesinleştiğinde Vercel URL'siyle birlikte robots.txt ve sitemap.xml içindeki domaini güncelleyin.
 const siteUrl = 'https://oktar-anahtarcilik.vercel.app'
 
-const offerServiceTypes = services.slice(0, 7).map((service) => service.title)
+const offerServiceTypes = services.slice(0, 8).map((service) => service.title)
 const localBusinessServiceTypes = [...offerServiceTypes, 'Anahtarcılık Hizmetleri']
 
 const localBusinessJsonLd = {

@@ -21,8 +21,8 @@ const services = ['Ev çilingir', 'Oto çilingir', 'Kasa çilingir'] as const
         </h1>
 
         <p class="hero-section__description">
-          Oktar Anahtarcılık; ev çilingir, oto çilingir, oto kilit, kasa çilingir, kapı açma,
-          kilit değişimi ve yedek anahtar hizmetlerinde hızlı iletişim kurabileceğiniz yerel işletmedir.
+          Oktar Anahtarcılık; ev çilingir, oto çilingir, oto kilit, oto anahtar, kasa çilingir,
+          kapı açma, kilit değişimi ve yedek anahtar hizmetlerinde hızlı iletişim kurabileceğiniz yerel işletmedir.
         </p>
 
         <div class="hero-section__actions">
